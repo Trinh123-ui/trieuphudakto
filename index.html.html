@@ -1,0 +1,2988 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Ai là Triệu phú Sử học: Chiến thắng Đăk Tô – Tân Cảnh (24/4/1972)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ==========================================================================
+       1. HỆ THỐNG MÀU SẮC & HIỆU ỨNG TRƯỜNG QUAY "AI LÀ TRIỆU PHÚ"
+       ========================================================================== */
+    :root {
+      --navy-deep: #070d24;
+      --navy-royal: #0a143c;
+      --navy-panel: #0d1b4e;
+      --navy-box: #070e2e;
+      --blue-glow: #3b82f6;
+      --cyan-neon: #38bdf8;
+      --gold-main: #f5c84c;
+      --gold-bright: #fbbf24;
+      --gold-light: #fef08a;
+      --orange-lock: #ea580c;
+      --emerald-win: #10b981;
+      --emerald-dark: #064e3b;
+      --red-lose: #ef4444;
+      --red-dark: #7f1d1d;
+      --text-white: #f8fafc;
+      --text-muted: #94a3b8;
+      --transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: hidden;
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 50% 16%, rgba(37, 99, 235, 0.34) 0%, rgba(10, 20, 60, 0.9) 46%, var(--navy-deep) 100%);
+      background-color: var(--navy-deep);
+      color: var(--text-white);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: -140px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 820px;
+      height: 820px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, rgba(245, 200, 76, 0.07) 45%, transparent 72%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ==========================================================================
+       2. THANH ĐIỀU KHIỂN TRÊN CÙNG (TOP STUDIO HEADER)
+       ========================================================================== */
+    .studio-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: linear-gradient(180deg, rgba(7, 13, 36, 0.98) 0%, rgba(10, 20, 60, 0.96) 100%);
+      border-bottom: 2px solid var(--gold-main);
+      backdrop-filter: blur(8px);
+      padding: 8px 12px;
+    }
+
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand-cluster {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .millionaire-emblem {
+      width: 42px;
+      height: 42px;
+      min-width: 42px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #1e3a8a 0%, #070d24 100%);
+      border: 2px solid var(--gold-main);
+      box-shadow: 0 0 14px rgba(245, 200, 76, 0.6), inset 0 0 8px rgba(56, 189, 248, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .brand-text-wrap {
+      min-width: 0;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-main);
+      text-transform: uppercase;
+    }
+
+    .brand-title {
+      font-family: 'Oswald', 'Be Vietnam Pro', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .hud-btn {
+      min-height: 40px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold-main);
+      background: linear-gradient(180deg, #172554 0%, #091130 100%);
+      color: var(--gold-light);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .hud-btn:hover {
+      background: #1e3a8a;
+      box-shadow: 0 0 12px rgba(245, 200, 76, 0.45);
+    }
+
+    .hud-btn.cyan-outline {
+      border-color: var(--cyan-neon);
+      color: #e0f2fe;
+    }
+
+    .hud-btn.playing-theme {
+      background: linear-gradient(180deg, #d97706 0%, #92400e 100%);
+      color: #ffffff;
+      box-shadow: 0 0 14px rgba(245, 200, 76, 0.7);
+    }
+
+    .hud-btn.muted {
+      border-color: #475569;
+      color: #94a3b8;
+      background: #0f172a;
+    }
+
+    /* ==========================================================================
+       3. KHUNG CHỨA CHÍNH & CÁC MÀN HÌNH
+       ========================================================================== */
+    .main-stage {
+      position: relative;
+      z-index: 1;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 12px 36px;
+    }
+
+    .screen {
+      display: none;
+      animation: fadeUp 0.35s ease;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================================================
+       4. MÀN HÌNH 1: ĐĂNG KÝ NGƯỜI CHƠI BẮT BUỘC NHẬP TÊN
+       ========================================================================== */
+    .login-wrapper {
+      max-width: 740px;
+      margin: 6px auto 0;
+      background: linear-gradient(160deg, rgba(15, 27, 76, 0.96) 0%, rgba(7, 13, 36, 0.99) 100%);
+      border: 2px solid var(--gold-main);
+      border-radius: 22px;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.7), 0 0 32px rgba(59, 130, 246, 0.28);
+      overflow: hidden;
+    }
+
+    .login-hero {
+      padding: 22px 18px 18px;
+      text-align: center;
+      background: radial-gradient(circle at top, rgba(37, 99, 235, 0.38) 0%, transparent 75%);
+      border-bottom: 1.5px solid rgba(245, 200, 76, 0.35);
+    }
+
+    .logo-ring {
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #1e3a8a 0%, #070d24 68%, #1d4ed8 100%);
+      border: 3px solid var(--gold-main);
+      box-shadow: 0 0 28px rgba(245, 200, 76, 0.5), inset 0 0 18px rgba(56, 189, 248, 0.6);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+
+    .logo-ring span {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(245, 200, 76, 0.16);
+      border: 1.5px solid var(--gold-main);
+      color: var(--gold-light);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-family: 'Oswald', 'Be Vietnam Pro', sans-serif;
+      font-size: 1.46rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.25;
+      margin-bottom: 8px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-subtitle {
+      font-size: 0.89rem;
+      color: #cbd5e1;
+      max-width: 600px;
+      margin: 0 auto 14px;
+    }
+
+    .btn-demo-theme {
+      min-height: 44px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--cyan-neon);
+      background: linear-gradient(180deg, #0c4a6e 0%, #082f49 100%);
+      color: #e0f2fe;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.35);
+      transition: var(--transition);
+    }
+
+    .btn-demo-theme:hover {
+      border-color: var(--gold-main);
+      color: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-demo-theme.active-play {
+      border-color: var(--gold-main);
+      background: linear-gradient(180deg, #b45309 0%, #78350f 100%);
+      color: #fef08a;
+    }
+
+    .login-content {
+      padding: 18px 18px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .rules-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .rule-card {
+      background: rgba(7, 14, 46, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 10px 10px;
+      text-align: center;
+    }
+
+    .rule-card strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--gold-main);
+      font-weight: 900;
+    }
+
+    .rule-card span {
+      font-size: 0.74rem;
+      color: #cbd5e1;
+    }
+
+    .reg-form {
+      background: rgba(4, 8, 26, 0.78);
+      border: 1.5px solid rgba(245, 200, 76, 0.4);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .req-mark {
+      color: #f87171;
+      font-weight: 900;
+    }
+
+    .studio-input {
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 2px solid #2563eb;
+      background: #070e2e;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .studio-input::placeholder {
+      color: #64748b;
+      font-weight: 400;
+    }
+
+    .studio-input:focus {
+      outline: none;
+      border-color: var(--gold-main);
+      box-shadow: 0 0 0 3px rgba(245, 200, 76, 0.25);
+    }
+
+    .studio-input.error {
+      border-color: var(--red-lose);
+      background: rgba(127, 29, 29, 0.35);
+      animation: shake 0.4s ease;
+    }
+
+    .field-error {
+      display: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #fca5a5;
+    }
+
+    .field-error.visible {
+      display: block;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-7px); }
+      40% { transform: translateX(7px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+    }
+
+    .btn-hotseat {
+      width: 100%;
+      min-height: 56px;
+      padding: 14px 20px;
+      border-radius: 999px;
+      border: 2px solid var(--gold-light);
+      background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+      color: #090d16;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.45);
+      transition: var(--transition);
+    }
+
+    .btn-hotseat:hover {
+      filter: brightness(1.07);
+      transform: translateY(-1px);
+    }
+
+    .btn-hotseat:active {
+      transform: scale(0.985);
+    }
+
+    /* ==========================================================================
+       5. MÀN HÌNH 2: SÂN KHẤU CHÍNH "AI LÀ TRIỆU PHÚ" (70% STAGE / 30% LADDER)
+       ========================================================================== */
+    .game-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .contestant-bar {
+      background: linear-gradient(90deg, rgba(13, 27, 78, 0.94) 0%, rgba(7, 14, 46, 0.96) 100%);
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      border-radius: 14px;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .contestant-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .contestant-name {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .contestant-prize {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold-main);
+    }
+
+    .contestant-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-walkaway {
+      min-height: 42px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1.5px solid #f87171;
+      background: rgba(127, 29, 29, 0.72);
+      color: #fecaca;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-walkaway:hover {
+      background: #991b1b;
+      color: #ffffff;
+    }
+
+    .btn-mobile-ladder {
+      min-height: 42px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--cyan-neon);
+      background: rgba(14, 116, 144, 0.35);
+      color: #e0f2fe;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Thanh 4 Quyền trợ giúp */
+    .lifelines-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .lifeline-btn {
+      min-height: 54px;
+      padding: 6px 4px;
+      border-radius: 999px;
+      border: 2px solid var(--cyan-neon);
+      background: radial-gradient(circle at center, #1e3a8a 0%, #070e2e 100%);
+      color: #ffffff;
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      box-shadow: 0 4px 14px rgba(56, 189, 248, 0.25);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lifeline-btn:hover:not(:disabled) {
+      border-color: var(--gold-main);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(245, 200, 76, 0.4);
+    }
+
+    .lifeline-icon {
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: var(--gold-main);
+      line-height: 1.1;
+    }
+
+    .lifeline-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      text-align: center;
+      line-height: 1.15;
+    }
+
+    .lifeline-btn:disabled,
+    .lifeline-btn.used {
+      opacity: 0.36;
+      border-color: #475569;
+      background: #0f172a;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .lifeline-btn.used::after {
+      content: "✕";
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: rgba(239, 68, 68, 0.88);
+      pointer-events: none;
+    }
+
+    /* ==========================================================================
+       6. KHUNG LỤC GIÁC / VÁT CẠNH ĐẶC TRƯNG "AI LÀ TRIỆU PHÚ"
+       ========================================================================== */
+    .stage-center-area {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .question-meta-pill {
+      align-self: center;
+      padding: 5px 16px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #1e3a8a, #312e81);
+      border: 1.5px solid var(--gold-main);
+      color: var(--gold-light);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    .millionaire-row-line {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
+    }
+
+    .millionaire-row-line::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent 0%, var(--cyan-neon) 15%, var(--gold-main) 50%, var(--cyan-neon) 85%, transparent 100%);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .question-hex-outer {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      background: linear-gradient(90deg, var(--cyan-neon), var(--gold-main), var(--cyan-neon));
+      padding: 2.5px;
+      clip-path: polygon(22px 0%, calc(100% - 22px) 0%, 100% 50%, calc(100% - 22px) 100%, 22px 100%, 0% 50%);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    .question-hex-inner {
+      background: radial-gradient(circle at center, #132568 0%, #060c29 100%);
+      clip-path: polygon(21px 0%, calc(100% - 21px) 0%, 100% 50%, calc(100% - 21px) 100%, 21px 100%, 0% 50%);
+      padding: 20px 32px;
+      min-height: 98px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.5;
+    }
+
+    .answers-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .answer-hex-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .answer-hex-wrap::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.65), transparent);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .answer-btn {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      min-height: 58px;
+      padding: 2px;
+      border: none;
+      background: linear-gradient(90deg, #38bdf8, #93c5fd, #38bdf8);
+      clip-path: polygon(18px 0%, calc(100% - 18px) 0%, 100% 50%, calc(100% - 18px) 100%, 18px 100%, 0% 50%);
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: left;
+      font-family: inherit;
+    }
+
+    .answer-btn-inner {
+      width: 100%;
+      height: 100%;
+      min-height: 54px;
+      padding: 11px 26px;
+      background: linear-gradient(180deg, #0f1f5c 0%, #060c2b 100%);
+      clip-path: polygon(17px 0%, calc(100% - 17px) 0%, 100% 50%, calc(100% - 17px) 100%, 17px 100%, 0% 50%);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #ffffff;
+      font-size: 0.94rem;
+      font-weight: 600;
+      line-height: 1.38;
+      transition: var(--transition);
+    }
+
+    .answer-btn:hover:not(:disabled) {
+      background: linear-gradient(90deg, var(--gold-main), #fef08a, var(--gold-main));
+      transform: scale(1.01);
+    }
+
+    .answer-btn:hover:not(:disabled) .answer-btn-inner {
+      background: linear-gradient(180deg, #1d3587 0%, #0b1647 100%);
+    }
+
+    .ans-letter {
+      color: var(--gold-main);
+      font-weight: 900;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .ans-diamond {
+      color: var(--gold-main);
+      font-size: 0.72rem;
+      flex-shrink: 0;
+    }
+
+    /* Trạng thái Khóa đáp án (Cam rực rỡ hồi hộp) */
+    .answer-btn.locked {
+      background: linear-gradient(90deg, #fef08a, #f59e0b, #fef08a);
+      animation: pulseLock 0.55s infinite alternate;
+    }
+
+    .answer-btn.locked .answer-btn-inner {
+      background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%);
+      color: #090d16;
+      font-weight: 800;
+    }
+
+    .answer-btn.locked .ans-letter,
+    .answer-btn.locked .ans-diamond {
+      color: #090d16;
+    }
+
+    @keyframes pulseLock {
+      from { filter: brightness(1); }
+      to { filter: brightness(1.22); }
+    }
+
+    /* Trạng thái Đáp án ĐÚNG */
+    .answer-btn.correct {
+      background: linear-gradient(90deg, #a7f3d0, #10b981, #a7f3d0);
+      animation: winFlash 0.45s ease 3;
+    }
+
+    .answer-btn.correct .answer-btn-inner {
+      background: linear-gradient(180deg, #10b981 0%, #047857 100%);
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .answer-btn.correct .ans-letter,
+    .answer-btn.correct .ans-diamond {
+      color: #fef08a;
+    }
+
+    @keyframes winFlash {
+      0%, 100% { filter: brightness(1); }
+      50% { filter: brightness(1.32); }
+    }
+
+    /* Trạng thái Đáp án SAI */
+    .answer-btn.wrong {
+      background: linear-gradient(90deg, #fecaca, #ef4444, #fecaca);
+    }
+
+    .answer-btn.wrong .answer-btn-inner {
+      background: linear-gradient(180deg, #ef4444 0%, #991b1b 100%);
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .answer-btn.wrong .ans-letter,
+    .answer-btn.wrong .ans-diamond {
+      color: #ffffff;
+    }
+
+    /* Trạng thái bị loại bởi 50:50 */
+    .answer-btn.eliminated {
+      opacity: 0.22;
+      pointer-events: none;
+      filter: grayscale(1);
+    }
+
+    .suspense-banner {
+      display: none;
+      text-align: center;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(245, 200, 76, 0.18);
+      border: 1.5px solid var(--gold-main);
+      color: var(--gold-light);
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+
+    .suspense-banner.visible {
+      display: block;
+      animation: fadeUp 0.25s ease;
+    }
+
+    .history-modal-card {
+      display: none;
+      background: linear-gradient(160deg, rgba(13, 27, 78, 0.97) 0%, rgba(6, 11, 36, 0.99) 100%);
+      border: 2px solid var(--gold-main);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+      animation: fadeUp 0.3s ease;
+    }
+
+    .history-modal-card.visible {
+      display: block;
+    }
+
+    .history-modal-card.win-card {
+      border-color: var(--emerald-win);
+    }
+
+    .history-modal-card.lose-card {
+      border-color: var(--red-lose);
+    }
+
+    .history-card-title {
+      font-size: 0.94rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .win-card .history-card-title {
+      color: #34d399;
+    }
+
+    .lose-card .history-card-title {
+      color: #f87171;
+    }
+
+    .history-card-body {
+      font-size: 0.91rem;
+      color: #e2e8f0;
+      line-height: 1.55;
+      margin-bottom: 14px;
+    }
+
+    /* ==========================================================================
+       7. CỘT THANG 15 MỐC TIỀN THƯỞNG (ĐƠN VỊ: ĐỒNG)
+       ========================================================================== */
+    .ladder-panel {
+      background: linear-gradient(180deg, rgba(10, 20, 60, 0.96) 0%, rgba(7, 13, 36, 0.98) 100%);
+      border: 2px solid rgba(245, 200, 76, 0.55);
+      border-radius: 18px;
+      padding: 14px 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+
+    .ladder-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      border-bottom: 1.5px solid rgba(245, 200, 76, 0.35);
+      font-size: 0.84rem;
+      font-weight: 900;
+      color: var(--gold-main);
+      text-transform: uppercase;
+    }
+
+    .ladder-close-mobile {
+      background: rgba(239, 68, 68, 0.25);
+      border: 1px solid #f87171;
+      color: #fecaca;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .ladder-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .ladder-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--gold-main);
+      transition: var(--transition);
+    }
+
+    .ladder-row.milestone {
+      color: #ffffff;
+      font-weight: 900;
+      background: rgba(245, 200, 76, 0.14);
+      border: 1px solid rgba(245, 200, 76, 0.38);
+    }
+
+    .ladder-row.passed {
+      color: #34d399;
+    }
+
+    .ladder-row.passed .ladder-dot {
+      color: #34d399;
+    }
+
+    .ladder-row.current {
+      background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+      color: #090d16;
+      font-weight: 900;
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.6);
+      transform: scale(1.02);
+    }
+
+    .ladder-row.current .ladder-dot {
+      color: #090d16;
+    }
+
+    .ladder-qnum {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 56px;
+    }
+
+    /* ==========================================================================
+       8. POPUP CÁC QUYỀN TRỢ GIÚP
+       ========================================================================== */
+    .studio-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(2, 6, 23, 0.84);
+      backdrop-filter: blur(5px);
+      padding: 16px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .studio-modal-overlay.open {
+      display: flex;
+      animation: fadeUp 0.25s ease;
+    }
+
+    .studio-modal-box {
+      width: 100%;
+      max-width: 480px;
+      background: linear-gradient(165deg, #10205c 0%, #060b24 100%);
+      border: 2px solid var(--gold-main);
+      border-radius: 20px;
+      padding: 20px 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+      color: #ffffff;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1.5px solid rgba(245, 200, 76, 0.35);
+    }
+
+    .modal-head h3 {
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--gold-main);
+      text-transform: uppercase;
+    }
+
+    .expert-profile {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+    }
+
+    .expert-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--gold-main);
+      color: #090d16;
+      font-weight: 900;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .call-timer-pill {
+      margin-left: auto;
+      background: #064e3b;
+      border: 1px solid #34d399;
+      color: #6ee7b7;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .expert-speech {
+      background: rgba(4, 8, 26, 0.75);
+      border-left: 4px solid var(--gold-main);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: #f1f5f9;
+      margin-bottom: 14px;
+    }
+
+    .audience-chart {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      height: 185px;
+      align-items: end;
+      background: rgba(4, 8, 26, 0.75);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 14px;
+      padding: 16px 14px 12px;
+      margin-bottom: 14px;
+    }
+
+    .bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .bar-pct {
+      font-size: 0.82rem;
+      font-weight: 900;
+      color: var(--gold-light);
+    }
+
+    .bar-fill {
+      width: 100%;
+      max-width: 48px;
+      background: linear-gradient(180deg, #38bdf8 0%, #1d4ed8 100%);
+      border: 1.5px solid #93c5fd;
+      border-radius: 8px 8px 2px 2px;
+      transition: height 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      min-height: 6px;
+    }
+
+    .bar-fill.top-bar {
+      background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+      border-color: #fef08a;
+    }
+
+    .bar-letter {
+      font-weight: 900;
+      font-size: 0.9rem;
+      color: #ffffff;
+    }
+
+    /* ==========================================================================
+       9. MÀN HÌNH 3: GIẤY CHỨNG NHẬN VINH DANH & BẢNG VÀNG THÀNH TÍCH
+       ========================================================================== */
+    .result-wrapper {
+      max-width: 840px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .cert-card {
+      background: radial-gradient(circle at top, #13286e 0%, #070d24 100%);
+      border: 3px solid var(--gold-main);
+      border-radius: 22px;
+      padding: 24px 18px;
+      text-align: center;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.7), 0 0 32px rgba(245, 200, 76, 0.25);
+      position: relative;
+    }
+
+    .cert-top-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-main);
+      text-transform: uppercase;
+    }
+
+    .cert-main-title {
+      font-family: 'Oswald', 'Be Vietnam Pro', sans-serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-transform: uppercase;
+      margin: 6px 0 10px;
+    }
+
+    .cert-player {
+      font-family: 'Oswald', 'Be Vietnam Pro', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      word-break: break-word;
+    }
+
+    .cert-unit {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+
+    .cert-rank-badge {
+      display: inline-block;
+      padding: 7px 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #b45309, #f59e0b, #b45309);
+      color: #090d16;
+      font-weight: 900;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      border: 1.5px solid #fef08a;
+    }
+
+    .cert-prize-box {
+      background: rgba(4, 8, 26, 0.78);
+      border: 1.5px solid var(--cyan-neon);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+
+    .cert-prize-label {
+      font-size: 0.8rem;
+      color: #94a3b8;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+
+    .cert-prize-value {
+      font-family: 'Oswald', 'Be Vietnam Pro', sans-serif;
+      font-size: 1.95rem;
+      font-weight: 700;
+      color: #10b981;
+      text-shadow: 0 0 16px rgba(16, 185, 129, 0.35);
+    }
+
+    .cert-reason {
+      font-size: 0.92rem;
+      color: #e2e8f0;
+      margin-bottom: 6px;
+      line-height: 1.55;
+    }
+
+    .leaderboard-panel {
+      background: rgba(10, 20, 60, 0.95);
+      border: 2px solid rgba(245, 200, 76, 0.5);
+      border-radius: 18px;
+      padding: 16px;
+    }
+
+    .lb-title {
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: var(--gold-main);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .lb-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+
+    .lb-table th {
+      background: #172554;
+      color: var(--gold-light);
+      padding: 8px 6px;
+      text-align: left;
+      font-weight: 800;
+    }
+
+    .lb-table td {
+      padding: 8px 6px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      color: #f1f5f9;
+    }
+
+    .lb-table tr.highlight-me {
+      background: rgba(245, 200, 76, 0.2);
+      font-weight: 800;
+    }
+
+    .result-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .btn-secondary-navy {
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 16px;
+      border-radius: 999px;
+      border: 2px solid var(--cyan-neon);
+      background: linear-gradient(180deg, #1e3a8a 0%, #091130 100%);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+
+    .btn-secondary-navy:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-print-cert {
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 16px;
+      border-radius: 999px;
+      border: 2px solid #34d399;
+      background: linear-gradient(180deg, #065f46 0%, #064e3b 100%);
+      color: #ecfdf5;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+
+    .btn-print-cert:hover {
+      background: #047857;
+    }
+
+    /* ==========================================================================
+       10. ADAPTIVE BREAKPOINTS & CHẾ ĐỘ IN CHỨNG NHẬN
+       ========================================================================== */
+    @media (min-width: 600px) {
+      .rules-strip {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 899px) {
+      .ladder-panel {
+        display: none;
+        position: fixed;
+        inset: 12px;
+        z-index: 95;
+        overflow-y: auto;
+      }
+      .ladder-panel.mobile-open {
+        display: block;
+        animation: fadeUp 0.25s ease;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .brand-title {
+        font-size: 1.25rem;
+      }
+      .hero-title {
+        font-size: 1.8rem;
+      }
+      .game-layout {
+        grid-template-columns: 7fr 3fr;
+        gap: 20px;
+      }
+      .answers-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .question-hex-inner {
+        font-size: 1.15rem;
+        padding: 24px 42px;
+        min-height: 112px;
+      }
+      .btn-mobile-ladder,
+      .ladder-close-mobile {
+        display: none;
+      }
+      .result-actions {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .studio-header, .leaderboard-panel, .result-actions {
+        display: none !important;
+      }
+      .cert-card {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border: 3px solid #b45309 !important;
+        box-shadow: none !important;
+      }
+      .cert-main-title, .cert-player {
+        color: #1e293b !important;
+      }
+      .cert-unit, .cert-reason {
+        color: #334155 !important;
+      }
+      .cert-prize-box {
+        background: #f8fafc !important;
+        border: 2px solid #0284c7 !important;
+      }
+      .cert-prize-value {
+        color: #047857 !important;
+        text-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       THANH TRẠNG THÁI TRƯỜNG QUAY PHÍA TRÊN
+       ======================================================================== -->
+  <header class="studio-header">
+    <div class="header-inner">
+      <div class="brand-cluster">
+        <div class="millionaire-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#f5c84c">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+        </div>
+        <div class="brand-text-wrap">
+          <div class="brand-sub">AI LÀ TRIỆU PHÚ SỬ HỌC</div>
+          <h1 class="brand-title">CHIẾN THẮNG ĐĂK TÔ – TÂN CẢNH (24/4/1972)</h1>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="hud-btn cyan-outline" id="btn-header-theme" title="Phát nhạc hiệu mở đầu Ai là triệu phú">
+          <span>🎵</span>
+          <span id="header-theme-label">Nhạc hiệu</span>
+        </button>
+        <button type="button" class="hud-btn" id="btn-sound" aria-label="Bật hoặc tắt âm thanh">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <span id="sound-label">Bật tiếng</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-stage">
+
+    <!-- ======================================================================
+         MÀN HÌNH 1: ĐĂNG KÝ NGƯỜI CHƠI BẮT BUỘC NHẬP TÊN
+         ====================================================================== -->
+    <section class="screen active" id="screen-login" aria-label="Đăng ký lên ghế nóng">
+      <div class="login-wrapper">
+        <div class="login-hero">
+          <div class="logo-ring" aria-hidden="true">
+            <span>AI LÀ</span>
+            <span style="color:#38bdf8; font-size:0.84rem;">TRIỆU PHÚ</span>
+            <span>LỊCH SỬ</span>
+          </div>
+          <div class="hero-badge">★ CHUYÊN ĐỀ CHIẾN THẮNG ĐĂK TÔ – TÂN CẢNH (24/4/1972) ★</div>
+          <h2 class="hero-title">AI LÀ TRIỆU PHÚ SỬ HỌC:<br/>CHIẾN THẮNG ĐĂK TÔ – TÂN CẢNH</h2>
+          <p class="hero-subtitle">
+            Chinh phục 15 bậc thang tiền thưởng chuẩn xác về trận tiến công hiệp đồng binh chủng giải phóng Đăk Tô – Tân Cảnh và Bảo vật quốc gia Xe tăng T-59 số hiệu 377.
+          </p>
+          <button type="button" class="btn-demo-theme" id="btn-intro-theme">
+            <span>🎺</span>
+            <span id="intro-theme-text">Nghe nhạc hiệu Ai là triệu phú</span>
+          </button>
+        </div>
+
+        <div class="login-content">
+          <div class="rules-strip">
+            <div class="rule-card">
+              <strong>15 Câu hỏi</strong>
+              <span>Thưởng tối đa 150.000.000 đồng</span>
+            </div>
+            <div class="rule-card">
+              <strong>3 Mốc an toàn</strong>
+              <span>2 triệu • 22 triệu • 150 triệu đồng</span>
+            </div>
+            <div class="rule-card">
+              <strong>4 Quyền trợ giúp</strong>
+              <span>50:50, Chuyên gia, Khán giả, Đổi câu</span>
+            </div>
+          </div>
+
+          <form class="reg-form" id="reg-form" novalidate>
+            <div class="field-group">
+              <label class="field-label" for="player-name">
+                Họ và tên người chơi <span class="req-mark">* (Bắt buộc nhập để lên ghế nóng)</span>
+              </label>
+              <input
+                type="text"
+                id="player-name"
+                class="studio-input"
+                placeholder="Nhập họ và tên của bạn (VD: Nguyễn Tuyết Mai)..."
+                maxlength="45"
+                autocomplete="name"
+                required
+              />
+              <div class="field-error" id="name-error" role="alert">
+                ⚠️ Vui lòng nhập Họ và tên (tối thiểu 2 ký tự) trước khi bước lên ghế nóng!
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="player-unit">
+                Lớp / Đơn vị công tác <span style="font-weight:400; color:#94a3b8;">(Tùy chọn)</span>
+              </label>
+              <input
+                type="text"
+                id="player-unit"
+                class="studio-input"
+                placeholder="Ví dụ: Lớp 8A1 - Trường TH-THCS Nguyễn Du"
+                maxlength="45"
+              />
+            </div>
+
+            <button type="submit" class="btn-hotseat" id="btn-start">
+              <span>BƯỚC LÊN GHẾ NÓNG</span>
+              <span style="font-size:1.15rem;">▶</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MÀN HÌNH 2: SÂN KHẤU THI ĐẤU 15 CÂU HỎI
+         ====================================================================== -->
+    <section class="screen" id="screen-game" aria-label="Sân khấu Ai là triệu phú">
+      <div class="game-layout">
+        <div class="stage-left-col">
+          <div class="contestant-bar">
+            <div class="contestant-info">
+              <div class="contestant-name" id="hud-contestant">Thí sinh: ---</div>
+              <div class="contestant-prize" id="hud-safe-prize">Tiền thưởng hiện có: 0 đồng • Mốc an toàn: 0 đồng</div>
+            </div>
+            <div class="contestant-controls">
+              <button type="button" class="btn-mobile-ladder" id="btn-open-ladder">
+                <span>💰 Thang tiền thưởng</span>
+              </button>
+              <button type="button" class="btn-walkaway" id="btn-walkaway">
+                Dừng cuộc chơi (Nhận 0 đ)
+              </button>
+            </div>
+          </div>
+
+          <div class="lifelines-bar" aria-label="Các quyền trợ giúp">
+            <button type="button" class="lifeline-btn" id="ll-5050" title="Loại bỏ 2 phương án sai">
+              <span class="lifeline-icon">50:50</span>
+              <span class="lifeline-label">Bỏ 2 đáp án sai</span>
+            </button>
+            <button type="button" class="lifeline-btn" id="ll-expert" title="Gọi điện cho Chuyên gia Lịch sử">
+              <span class="lifeline-icon">📞</span>
+              <span class="lifeline-label">Gọi Chuyên gia</span>
+            </button>
+            <button type="button" class="lifeline-btn" id="ll-audience" title="Hỏi ý kiến khán giả trường quay">
+              <span class="lifeline-icon">📊</span>
+              <span class="lifeline-label">Hỏi Khán giả</span>
+            </button>
+            <button type="button" class="lifeline-btn" id="ll-swap" title="Đổi sang câu hỏi dự phòng">
+              <span class="lifeline-icon">🔄</span>
+              <span class="lifeline-label">Đổi câu hỏi</span>
+            </button>
+          </div>
+
+          <div class="stage-center-area">
+            <div class="question-meta-pill" id="q-meta-pill">CÂU HỎI 1 / 15 • TIỀN THƯỞNG: 200.000 ĐỒNG</div>
+
+            <div class="millionaire-row-line">
+              <div class="question-hex-outer">
+                <div class="question-hex-inner" id="question-text">
+                  Đang tải nội dung câu hỏi...
+                </div>
+              </div>
+            </div>
+
+            <div class="answers-grid" id="answers-grid"></div>
+
+            <div class="suspense-banner" id="suspense-banner" role="status" aria-live="polite">
+              ⏳ Câu trả lời cuối cùng của bạn là...? Đang kết nối trường quay...
+            </div>
+
+            <div class="history-modal-card" id="history-card" role="alert" aria-live="polite">
+              <div class="history-card-title" id="history-card-title"></div>
+              <div class="history-card-body" id="history-card-body"></div>
+              <button type="button" class="btn-hotseat" id="btn-next-step">
+                <span id="btn-next-step-text">TIẾP TỤC CÂU TIẾP THEO ➔</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="ladder-panel" id="ladder-panel" aria-label="Thang 15 mốc tiền thưởng">
+          <div class="ladder-header">
+            <span>💰 THANG TIỀN THƯỞNG</span>
+            <button type="button" class="ladder-close-mobile" id="btn-close-ladder">Đóng ✕</button>
+          </div>
+          <ul class="ladder-list" id="ladder-list"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MÀN HÌNH 3: GIẤY CHỨNG NHẬN VINH DANH & BẢNG VÀNG THÀNH TÍCH
+         ====================================================================== -->
+    <section class="screen" id="screen-result" aria-label="Kết quả và Bảng vinh danh">
+      <div class="result-wrapper">
+        <div class="cert-card">
+          <div class="cert-top-tag">★ CHƯƠNG TRÌNH AI LÀ TRIỆU PHÚ SỬ HỌC ★</div>
+          <h2 class="cert-main-title">GIẤY CHỨNG NHẬN VINH DANH</h2>
+          <div style="font-size:0.86rem; color:#94a3b8;">Trân trọng trao tặng người chơi:</div>
+          <div class="cert-player" id="cert-player-name">NGUYỄN TUYẾT MAI</div>
+          <div class="cert-unit" id="cert-player-unit">Lớp / Đơn vị: Tự do</div>
+
+          <div class="cert-rank-badge" id="cert-rank-badge">★ NHÀ SỬ HỌC TRẺ XUẤT SẮC ★</div>
+
+          <div class="cert-prize-box">
+            <div class="cert-prize-label">TỔNG TIỀN THƯỞNG ĐẠT ĐƯỢC</div>
+            <div class="cert-prize-value" id="cert-final-prize">0 ĐỒNG</div>
+          </div>
+
+          <p class="cert-reason" id="cert-reason-text"></p>
+        </div>
+
+        <div class="leaderboard-panel">
+          <div class="lb-title">
+            <span>🏆 BẢNG VÀNG THÀNH TÍCH TRÊN THIẾT BỊ (TOP 10)</span>
+            <span style="font-size:0.75rem; color:#94a3b8; font-weight:600;">Đơn vị: đồng</span>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="lb-table">
+              <thead>
+                <tr>
+                  <th style="width:46px;">Hạng</th>
+                  <th>Họ và tên</th>
+                  <th>Lớp / Đơn vị</th>
+                  <th>Câu đạt</th>
+                  <th>Tiền thưởng</th>
+                </tr>
+              </thead>
+              <tbody id="lb-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" class="btn-hotseat" id="btn-play-again">
+            <span>🔄 CHƠI LẠI NGƯỜI NÀY</span>
+          </button>
+          <button type="button" class="btn-secondary-navy" id="btn-change-player">
+            <span>👤 NGƯỜI CHƠI MỚI</span>
+          </button>
+          <button type="button" class="btn-print-cert" id="btn-print-cert">
+            <span>🖨️ IN / LƯU CHỨNG NHẬN</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       POPUP HỖ TRỢ: GỌI ĐIỆN CHO CHUYÊN GIA & HỎI KHÁN GIẢ TRƯỜNG QUAY
+       ======================================================================== -->
+  <div class="studio-modal-overlay" id="lifeline-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="studio-modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">TRỢ GIÚP TRƯỜNG QUAY</h3>
+      </div>
+      <div id="modal-dynamic-content"></div>
+      <button type="button" class="btn-hotseat" id="btn-close-modal" style="min-height:48px;">
+        <span>CẢM ƠN & QUAY LẠI CÂU HỎI</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT: HỆ THỐNG NHẠC HIỆU "AI LÀ TRIỆU PHÚ" & GAME ENGINE (ĐƠN VỊ: ĐỒNG)
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ----------------------------------------------------------------------
+         1. THANG 15 MỐC TIỀN THƯỞNG CHUẨN "AI LÀ TRIỆU PHÚ" (ĐƠN VỊ: ĐỒNG)
+            Mốc an toàn: Câu 5 (2.000.000 đồng), Câu 10 (22.000.000 đồng), Câu 15 (150.000.000 đồng)
+         ---------------------------------------------------------------------- */
+      const PRIZE_LADDER = [
+        { level: 1,  amount: 200000,    numStr: '200.000',     millionNote: '',                 safe: false },
+        { level: 2,  amount: 400000,    numStr: '400.000',     millionNote: '',                 safe: false },
+        { level: 3,  amount: 600000,    numStr: '600.000',     millionNote: '',                 safe: false },
+        { level: 4,  amount: 1000000,   numStr: '1.000.000',   millionNote: '1 triệu đồng',     safe: false },
+        { level: 5,  amount: 2000000,   numStr: '2.000.000',   millionNote: '2 triệu đồng',     safe: true  },
+        { level: 6,  amount: 3000000,   numStr: '3.000.000',   millionNote: '3 triệu đồng',     safe: false },
+        { level: 7,  amount: 6000000,   numStr: '6.000.000',   millionNote: '6 triệu đồng',     safe: false },
+        { level: 8,  amount: 10000000,  numStr: '10.000.000',  millionNote: '10 triệu đồng',    safe: false },
+        { level: 9,  amount: 14000000,  numStr: '14.000.000',  millionNote: '14 triệu đồng',    safe: false },
+        { level: 10, amount: 22000000,  numStr: '22.000.000',  millionNote: '22 triệu đồng',    safe: true  },
+        { level: 11, amount: 30000000,  numStr: '30.000.000',  millionNote: '30 triệu đồng',    safe: false },
+        { level: 12, amount: 40000000,  numStr: '40.000.000',  millionNote: '40 triệu đồng',    safe: false },
+        { level: 13, amount: 60000000,  numStr: '60.000.000',  millionNote: '60 triệu đồng',    safe: false },
+        { level: 14, amount: 85000000,  numStr: '85.000.000',  millionNote: '85 triệu đồng',    safe: false },
+        { level: 15, amount: 150000000, numStr: '150.000.000', millionNote: '150 triệu đồng',   safe: true  }
+      ];
+
+      function formatMoneyLower(prizeObj) {
+        return `${prizeObj.numStr} đồng`;
+      }
+
+      function formatMoneyUpper(prizeObj) {
+        return `${prizeObj.numStr} ĐỒNG`;
+      }
+
+      function formatMoneyWithNote(prizeObj) {
+        if (prizeObj.millionNote) {
+          return `${prizeObj.numStr} đồng (${prizeObj.millionNote})`;
+        }
+        return `${prizeObj.numStr} đồng`;
+      }
+
+      /* ----------------------------------------------------------------------
+         2. BỘ 15 CÂU HỎI CHÍNH THỨC CHUẨN HÓA LỊCH SỬ (ĐĂK TÔ - TÂN CẢNH 24/4/1972)
+         ---------------------------------------------------------------------- */
+      const MAIN_QUESTIONS = [
+        {
+          q: 'Chiến thắng Đăk Tô – Tân Cảnh diễn ra vào ngày, tháng, năm nào?',
+          options: [
+            'Ngày 24/4/1972',
+            'Ngày 30/3/1972',
+            'Ngày 10/3/1975',
+            'Ngày 07/5/1954'
+          ],
+          correct: 0,
+          source: 'Theo sử liệu của Viện Lịch sử Quân sự Việt Nam, đêm 23 rạng sáng 24/4/1972 quân ta tổng công kích cụm cứ điểm Đăk Tô – Tân Cảnh và giành thắng lợi hoàn toàn trong ngày 24/4/1972.',
+          expertTip: 'Đây là mốc son chói lọi mùa Xuân – Hè năm 1972 tại Bắc Tây Nguyên. Đáp án chắc chắn là ngày 24/4/1972!'
+        },
+        {
+          q: 'Chiến thắng Đăk Tô – Tân Cảnh nằm trong chiến dịch tiến công chiến lược nào của quân và dân ta năm 1972?',
+          options: [
+            'Chiến dịch Bắc Tây Nguyên Xuân – Hè 1972',
+            'Chiến dịch Trị – Thiên Xuân – Hè 1972',
+            'Chiến dịch Nguyễn Huệ (Đông Nam Bộ) 1972',
+            'Chiến dịch Tây Nguyên mùa Xuân 1975'
+          ],
+          correct: 0,
+          source: 'Trận Đăk Tô – Tân Cảnh là trận then chốt mở màn quyết định của Chiến dịch Bắc Tây Nguyên Xuân – Hè 1972 (diễn ra từ 30/3 đến 5/6/1972).',
+          expertTip: 'Địa bàn Đăk Tô – Tân Cảnh thuộc tỉnh Kon Tum ở phía Bắc Tây Nguyên, thuộc Chiến dịch Bắc Tây Nguyên Xuân – Hè 1972.'
+        },
+        {
+          q: 'Hai tuyến giao thông huyết mạch nào giao nhau tại khu vực Đăk Tô – Tân Cảnh mà quân ta đã cắt đứt để cô lập địch?',
+          options: [
+            'Quốc lộ 14 và Đường 18',
+            'Quốc lộ 19 và Đường 7',
+            'Quốc lộ 24 và Đường 9',
+            'Quốc lộ 1A và Đường 20'
+          ],
+          correct: 0,
+          source: 'Quân ta đã tổ chức chốt chặn, cắt đứt hoàn toàn Quốc lộ 14 (nối Kon Tum – Tân Cảnh) và Đường 18 (từ Tân Cảnh đi Đăk Tô – Plei Cần), cô lập hoàn toàn cụm cứ điểm địch.',
+          expertTip: 'Tuyến trục dọc xuyên Tây Nguyên là Quốc lộ 14 kết nối với tuyến ngang Đường 18 đi qua Tân Cảnh.'
+        },
+        {
+          q: 'Căn cứ E42 (Tân Cảnh) là nơi đặt Sở chỉ huy tiền phương của sư đoàn nào thuộc Quân lực Việt Nam Cộng hòa?',
+          options: [
+            'Sư đoàn 22 Bộ binh',
+            'Sư đoàn 23 Bộ binh',
+            'Sư đoàn 1 Bộ binh',
+            'Sư đoàn Dù'
+          ],
+          correct: 0,
+          source: 'Căn cứ E42 (Tân Cảnh) được địch xây dựng kiên cố làm Sở chỉ huy tiền phương của Sư đoàn 22 Bộ binh QLVNCH phòng thủ tuyến Bắc Kon Tum.',
+          expertTip: 'Lực lượng chủ lực của quân đội Sài Gòn phòng giữ tại Tân Cảnh – Đăk Tô là Sư đoàn 22 Bộ binh.'
+        },
+        {
+          q: 'Chiếc xe tăng huyền thoại của Quân Giải phóng lập chiến công bắn cháy 7 xe tăng M41 của địch trong trận Đăk Tô – Tân Cảnh (24/4/1972) mang số hiệu bao nhiêu?',
+          options: [
+            'Xe tăng T-59 số hiệu 377',
+            'Xe tăng T-54 số hiệu 843',
+            'Xe tăng T-59 số hiệu 390',
+            'Xe tăng PT-76 số hiệu 555'
+          ],
+          correct: 0,
+          source: 'Xe tăng T-59 số hiệu 377 (thuộc Đại đội 7, Trung đoàn Xe tăng 203) đã chiến đấu quả cảm giữa vòng vây địch, bắn cháy 7 xe tăng M41 của quân đội Sài Gòn trước khi cả kíp xe anh dũng hy sinh.',
+          expertTip: 'Số hiệu 843 và 390 là hai xe tăng húc đổ cổng Dinh Độc Lập năm 1975; còn tại Đăk Tô – Tân Cảnh năm 1972 chính là Xe tăng T-59 số hiệu 377!'
+        },
+        {
+          q: 'Ai là Tư lệnh Mặt trận Tây Nguyên (B3) – Tư lệnh Chiến dịch Bắc Tây Nguyên Xuân – Hè 1972 chỉ huy trực tiếp trận Đăk Tô – Tân Cảnh?',
+          options: [
+            'Trung tướng Hoàng Minh Thảo',
+            'Đại tướng Văn Tiến Dũng',
+            'Thượng tướng Trần Văn Trà',
+            'Trung tướng Lê Trọng Tấn'
+          ],
+          correct: 0,
+          source: 'Bộ Tư lệnh Mặt trận Tây Nguyên (B3) – Chiến dịch Bắc Tây Nguyên năm 1972 do Trung tướng Hoàng Minh Thảo làm Tư lệnh, đồng chí Trương Chí Cương làm Chính ủy.',
+          expertTip: 'Vị tướng gắn bó mật thiết với chiến trường Tây Nguyên từ năm 1972 đến 1975 chính là Trung tướng Hoàng Minh Thảo.'
+        },
+        {
+          q: 'Trước khi đánh thẳng vào Đăk Tô – Tân Cảnh, quân ta đã tiêu diệt hai cứ điểm phòng ngự ngoại vi hiểm yếu nào ở phía tây sông Pô Kô?',
+          options: [
+            'Điểm cao 1015 (Charlie) và Điểm cao 1049 (Delta)',
+            'Điểm cao 601 và Điểm cao 724',
+            'Đồi A1 và Đồi Độc Lập',
+            'Điểm cao 875 và Đồi Ngọc Hồi'
+          ],
+          correct: 0,
+          source: 'Từ ngày 12/4 đến 21/4/1972, quân ta đã tiến công tiêu diệt dứt điểm Điểm cao 1015 (Charlie) và Điểm cao 1049 (Delta), phá vỡ lá chắn vòng ngoài phía tây sông Pô Kô.',
+          expertTip: 'Hai cứ điểm nổi tiếng ở phía tây sông Pô Kô bị hạ trước ngày 24/4/1972 là Điểm cao 1015 (Charlie) và Điểm cao 1049 (Delta).'
+        },
+        {
+          q: 'Loại vũ khí hiện đại nào lần đầu tiên được Quân Giải phóng đưa vào sử dụng trên chiến trường Tây Nguyên và phát huy uy lực lớn trong trận Đăk Tô – Tân Cảnh?',
+          options: [
+            'Tên lửa chống tăng có điều khiển B72',
+            'Tên lửa phòng không vác vai A72',
+            'Pháo phản lực tầm xa BM-21',
+            'Súng chống tăng ĐKZ-82'
+          ],
+          correct: 0,
+          source: 'Đêm 23/4/1972, tên lửa chống tăng có điều khiển B72 lần đầu xuất trận ở Tây Nguyên đã bắn chính xác, tiêu diệt nhiều xe tăng và lô cốt kiên cố của địch tại Tân Cảnh.',
+          expertTip: 'Ký hiệu loại tên lửa chống tăng có điều khiển bằng dây dẫn nổi tiếng năm 1972 là B72.'
+        },
+        {
+          q: 'Sư đoàn bộ binh chủ lực nào của Quân Giải phóng trực tiếp chỉ huy mũi đột kích chủ yếu đánh chiếm căn cứ E42 (Tân Cảnh) và Đăk Tô II?',
+          options: [
+            'Sư đoàn 2 Bộ binh',
+            'Sư đoàn 320A',
+            'Sư đoàn 308',
+            'Sư đoàn 312'
+          ],
+          correct: 0,
+          source: 'Sư đoàn 2 Bộ binh (được tăng cường xe tăng, pháo binh, công binh) trực tiếp tiến công tiêu diệt cụm cứ điểm Đăk Tô – Tân Cảnh.',
+          expertTip: 'Sư đoàn 320A đánh tuyến tây sông Pô Kô (1015, 1049), còn lực lượng trực tiếp đánh chiếm Tân Cảnh và Đăk Tô II là Sư đoàn 2 Bộ binh.'
+        },
+        {
+          q: 'Theo Quyết định số 41/QĐ-TTg ngày 30/01/2023 của Thủ tướng Chính phủ, hiện vật nào gắn với Chiến thắng Đăk Tô – Tân Cảnh được công nhận là Bảo vật quốc gia?',
+          options: [
+            'Xe tăng T-59 số hiệu 377',
+            'Khẩu pháo cao xạ 37mm trận địa Đăk Tô',
+            'Máy bay trinh sát L-19 thu được tại sân bay Phượng Hoàng',
+            'Bản đồ tác chiến Sở chỉ huy Sư đoàn 22'
+          ],
+          correct: 0,
+          source: 'Ngày 30/01/2023, Thủ tướng Chính phủ ký Quyết định số 41/QĐ-TTg công nhận Xe tăng T-59 số hiệu 377 (hiện trưng bày tại Di tích lịch sử Chiến thắng Đăk Tô – Tân Cảnh) là Bảo vật quốc gia.',
+          expertTip: 'Theo Quyết định 41/QĐ-TTg ngày 30/01/2023, hiện vật được công nhận Bảo vật quốc gia chính là Xe tăng T-59 số hiệu 377.'
+        },
+        {
+          q: 'Kíp chiến đấu anh hùng của Xe tăng T-59 số hiệu 377 trong trận Đăk Tô – Tân Cảnh ngày 24/4/1972 gồm 4 chiến sĩ nào?',
+          options: [
+            'Nguyễn Nhân Triển, Hoàng Văn Ái, Nguyễn Văn Khoát, Cao Trần Vịnh',
+            'Bùi Quang Thận, Thái Bá Minh, Nguyễn Văn Kỷ, Lữ Văn Họa',
+            'Vũ Đăng Toàn, Ngô Sỹ Nguyên, Nguyễn Văn Tập, Lê Văn Phượng',
+            'Phan Văn Bảy, Trần Minh Nghĩa, Lê Xuân Tấu, Nguyễn Kim Duyệt'
+          ],
+          correct: 0,
+          source: 'Kíp xe 377 gồm Trưởng xe Nguyễn Nhân Triển, Pháo thủ Hoàng Văn Ái, Lái xe Nguyễn Văn Khoát và Pháo thủ hai Cao Trần Vịnh đã chiến đấu anh dũng, tiêu diệt 7 xe tăng M41 địch và được truy tặng danh hiệu Anh hùng LLVTND.',
+          expertTip: 'Trưởng xe của kíp xe tăng 377 anh hùng là đồng chí Nguyễn Nhân Triển cùng 3 đồng đội Hoàng Văn Ái, Nguyễn Văn Khoát, Cao Trần Vịnh.'
+        },
+        {
+          q: 'Quân ta chính thức làm chủ hoàn toàn căn cứ E42 (Tân Cảnh) vào thời điểm nào trong ngày 24/4/1972?',
+          options: [
+            'Khoảng 11h00 trưa ngày 24/4/1972',
+            'Khoảng 05h30 sáng ngày 24/4/1972',
+            'Khoảng 17h30 chiều ngày 24/4/1972',
+            'Khoảng 22h00 đêm ngày 24/4/1972'
+          ],
+          correct: 0,
+          source: 'Sau khi pháo kích mở màn từ đêm 23 rạng sáng 24/4 và xung phong lúc 5h30 sáng, đến 11h00 trưa ngày 24/4/1972 quân ta đánh sập Sở chỉ huy tiền phương Sư đoàn 22 địch và làm chủ hoàn toàn căn cứ Tân Cảnh (E42).',
+          expertTip: 'Đêm 23 rạng sáng 24/4 là giờ mở màn pháo kích; đến 11h00 trưa ngày 24/4/1972 ta làm chủ hoàn toàn căn cứ Tân Cảnh (E42).'
+        },
+        {
+          q: 'Trong trận tiến công căn cứ Đăk Tô II (sân bay Phượng Hoàng) chiều ngày 24/4/1972, trung đoàn bộ binh nào của Sư đoàn 2 giữ vai trò mũi nhọn đột kích chủ yếu?',
+          options: [
+            'Trung đoàn 1 (Trung đoàn Ba Gia)',
+            'Trung đoàn 66',
+            'Trung đoàn 48',
+            'Trung đoàn 141'
+          ],
+          correct: 0,
+          source: 'Trong khi Trung đoàn 66 đánh chiếm Tân Cảnh (E42), thì Trung đoàn 1 (Trung đoàn Ba Gia anh hùng thuộc Sư đoàn 2) đảm nhiệm mũi tiến công chủ yếu tiêu diệt căn cứ Đăk Tô II và sân bay Phượng Hoàng.',
+          expertTip: 'Trung đoàn 66 đánh Tân Cảnh, còn mũi nhọn đánh chiếm căn cứ Đăk Tô II là Trung đoàn 1 (Trung đoàn Ba Gia).'
+        },
+        {
+          q: 'Điểm đặc sắc nhất về nghệ thuật quân sự của Quân Giải phóng trong trận Đăk Tô – Tân Cảnh (24/4/1972) là gì?',
+          options: [
+            'Lần đầu tiên thực hiện thắng lợi trận tiến công hiệp đồng binh chủng quy mô lớn tiêu diệt cụm phòng ngự mạnh cấp sư đoàn tăng cường',
+            'Nghệ thuật đánh du kích phân tán nhỏ lẻ tiêu hao sinh lực địch trong rừng sâu',
+            'Nghệ thuật phòng ngự trận địa kéo dài nhiều tháng để vây hãm đối phương',
+            'Nghệ thuật tập kích đường thủy bằng lực lượng đặc công nước'
+          ],
+          correct: 0,
+          source: 'Chiến thắng Đăk Tô – Tân Cảnh đánh dấu bước trưởng thành vượt bậc về nghệ thuật tác chiến hiệp đồng binh chủng quy mô lớn (bộ binh, xe tăng, pháo binh, tên lửa B72, cao xạ, công binh) lần đầu tiêu diệt gọn một cụm phòng ngự cấp sư đoàn tăng cường của địch.',
+          expertTip: 'Từ khóa cốt lõi của nghệ thuật quân sự trận Đăk Tô – Tân Cảnh là "tiến công hiệp đồng binh chủng quy mô lớn".'
+        },
+        {
+          q: 'Địa điểm Chiến thắng Đăk Tô – Tân Cảnh (gồm Căn cứ E42 và Bảo vật quốc gia Xe tăng 377) được Thủ tướng Chính phủ xếp hạng Di tích quốc gia đặc biệt vào năm nào?',
+          options: [
+            'Năm 2016 (Quyết định số 2499/QĐ-TTg ngày 22/12/2016)',
+            'Năm 2005 (Quyết định số 120/QĐ-TTg)',
+            'Năm 2010 (Quyết định số 548/QĐ-TTg)',
+            'Năm 2020 (Quyết định số 1820/QĐ-TTg)'
+          ],
+          correct: 0,
+          source: 'Ngày 22/12/2016, Thủ tướng Chính phủ ban hành Quyết định số 2499/QĐ-TTg xếp hạng Di tích lịch sử Địa điểm Chiến thắng Đăk Tô – Tân Cảnh là Di tích quốc gia đặc biệt.',
+          expertTip: 'Di tích lịch sử Địa điểm Chiến thắng Đăk Tô – Tân Cảnh được xếp hạng Di tích quốc gia đặc biệt vào cuối năm 2016.'
+        }
+      ];
+
+      /* ----------------------------------------------------------------------
+         3. 3 CÂU HỎI DỰ PHÒNG CHO QUYỀN TRỢ GIÚP "ĐỔI CÂU HỎI"
+         ---------------------------------------------------------------------- */
+      const BACKUP_QUESTIONS = [
+        {
+          q: 'Tư lệnh Sư đoàn 22 Bộ binh Quân lực Việt Nam Cộng hòa tử trận ngay tại Sở chỉ huy căn cứ Tân Cảnh ngày 24/4/1972 là ai?',
+          options: [
+            'Đại tá Lê Đức Đạt',
+            'Chuẩn tướng Lý Tòng Bá',
+            'Thiếu tướng Ngô Du',
+            'Đại tá Nguyễn Văn Toàn'
+          ],
+          correct: 0,
+          source: 'Trưa ngày 24/4/1972, khi quân ta đánh sập hầm chỉ huy căn cứ Tân Cảnh (E42), Tư lệnh Sư đoàn 22 QLVNCH là Đại tá Lê Đức Đạt đã tử trận tại chỗ.',
+          expertTip: 'Viên tư lệnh Sư đoàn 22 QLVNCH tử trận tại Sở chỉ huy Tân Cảnh là Đại tá Lê Đức Đạt.'
+        },
+        {
+          q: 'Trung đoàn xe tăng nào của Quân Giải phóng có Đại đội 7 trực tiếp tham gia mũi đột kích vào căn cứ E42 (Tân Cảnh) ngày 24/4/1972?',
+          options: [
+            'Trung đoàn 203 Xe tăng',
+            'Trung đoàn 202 Xe tăng',
+            'Lữ đoàn 273 Xe tăng',
+            'Trung đoàn 201 Xe tăng'
+          ],
+          correct: 0,
+          source: 'Đại đội 7 (trong đó có Xe tăng T-59 số hiệu 377) thuộc Trung đoàn 203 Xe tăng đã phối thuộc cùng bộ binh đột kích thắng lợi vào Đăk Tô – Tân Cảnh.',
+          expertTip: 'Đơn vị chủ quản của Đại đội 7 và Xe tăng 377 là Trung đoàn 203 Xe tăng.'
+        },
+        {
+          q: 'Trung đoàn bộ binh nào (phối thuộc đội hình Sư đoàn 10 / Sư đoàn 2 trên hướng Tân Cảnh) trực tiếp đánh chiếm khu trung tâm Sở chỉ huy căn cứ E42 sáng 24/4/1972?',
+          options: [
+            'Trung đoàn Bộ binh 66',
+            'Trung đoàn Bộ binh 141',
+            'Trung đoàn Bộ binh 28',
+            'Trung đoàn Bộ binh 95'
+          ],
+          correct: 0,
+          source: 'Trung đoàn Bộ binh 66 (đơn vị nòng cốt của Sư đoàn 10 Tây Nguyên sau này) hiệp đồng chặt chẽ cùng Đại đội 7 xe tăng T-59 đã xung phong thọc sâu đánh chiếm trung tâm căn cứ E42 (Tân Cảnh).',
+          expertTip: 'Đơn vị bộ binh nổi tiếng trực tiếp đánh chiếm trung tâm Tân Cảnh (E42) là Trung đoàn Bộ binh 66.'
+        }
+      ];
+
+      /* ----------------------------------------------------------------------
+         4. HỆ THỐNG ÂM THANH & NHẠC HIỆU CHUẨN "AI LÀ TRIỆU PHÚ" (WEB AUDIO API)
+         ---------------------------------------------------------------------- */
+      const MillionaireSoundEngine = (function () {
+        let ctx = null;
+        let masterGain = null;
+        let suspenseTimer = null;
+        let activeThemeTimers = [];
+        let isPlayingTheme = false;
+
+        function init() {
+          try {
+            if (!ctx) {
+              const AudioCtx = window.AudioContext || window.webkitAudioContext;
+              if (AudioCtx) {
+                ctx = new AudioCtx();
+                masterGain = ctx.createGain();
+                masterGain.gain.setValueAtTime(0.85, ctx.currentTime);
+                masterGain.connect(ctx.destination);
+              }
+            }
+            if (ctx && ctx.state === 'suspended') {
+              ctx.resume();
+            }
+          } catch (e) {}
+          return ctx;
+        }
+
+        function sched(fn, delayMs) {
+          const id = setTimeout(() => {
+            if (state.soundEnabled) fn();
+          }, delayMs);
+          activeThemeTimers.push(id);
+          return id;
+        }
+
+        function clearThemeTimers() {
+          activeThemeTimers.forEach(id => clearTimeout(id));
+          activeThemeTimers = [];
+          isPlayingTheme = false;
+          updateThemeButtonsUI(false);
+        }
+
+        function playVoice(freq, type, startOffset, duration, peakGain, detuneCents = 0) {
+          if (!state.soundEnabled) return;
+          const c = init();
+          if (!c) return;
+          try {
+            const now = c.currentTime + startOffset;
+            const osc = c.createOscillator();
+            const gain = c.createGain();
+            osc.type = type;
+            osc.frequency.setValueAtTime(freq, now);
+            if (detuneCents) osc.detune.setValueAtTime(detuneCents, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.linearRampToValueAtTime(peakGain, now + Math.min(0.04, duration * 0.25));
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+
+            osc.connect(gain);
+            gain.connect(masterGain);
+            osc.start(now);
+            osc.stop(now + duration + 0.03);
+          } catch (e) {}
+        }
+
+        function playTimpani(startFreq, endFreq, startOffset, duration, peakGain) {
+          if (!state.soundEnabled) return;
+          const c = init();
+          if (!c) return;
+          try {
+            const now = c.currentTime + startOffset;
+            const osc = c.createOscillator();
+            const gain = c.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(startFreq, now);
+            osc.frequency.exponentialRampToValueAtTime(endFreq, now + duration * 0.7);
+
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.linearRampToValueAtTime(peakGain, now + 0.015);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+
+            osc.connect(gain);
+            gain.connect(masterGain);
+            osc.start(now);
+            osc.stop(now + duration + 0.03);
+          } catch (e) {}
+        }
+
+        function playNoiseBurst(startOffset, duration, peakGain, filterType = 'highpass', filterFreq = 3200) {
+          if (!state.soundEnabled) return;
+          const c = init();
+          if (!c) return;
+          try {
+            const bufferSize = Math.floor(c.sampleRate * duration);
+            const buffer = c.createBuffer(1, bufferSize, c.sampleRate);
+            const data = buffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) {
+              data[i] = Math.random() * 2 - 1;
+            }
+
+            const noise = c.createBufferSource();
+            noise.buffer = buffer;
+
+            const filter = c.createBiquadFilter();
+            filter.type = filterType;
+            filter.frequency.setValueAtTime(filterFreq, c.currentTime + startOffset);
+
+            const gain = c.createGain();
+            const now = c.currentTime + startOffset;
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.linearRampToValueAtTime(peakGain, now + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+
+            noise.connect(filter);
+            filter.connect(gain);
+            gain.connect(masterGain);
+            noise.start(now);
+            noise.stop(now + duration + 0.02);
+          } catch (e) {}
+        }
+
+        function playOrchestraChord(freqs, startOffset, duration, peakGain) {
+          freqs.forEach((f, idx) => {
+            playVoice(f, 'sawtooth', startOffset, duration, peakGain * 0.42, (idx % 2 === 0 ? 5 : -5));
+            playVoice(f, 'triangle', startOffset, duration, peakGain * 0.58, 0);
+          });
+        }
+
+        /* 1. NHẠC HIỆU MỞ ĐẦU "AI LÀ TRIỆU PHÚ" (Giọng Rê thứ) */
+        function playIntroFanfare() {
+          if (!state.soundEnabled) return;
+          init();
+          clearThemeTimers();
+          isPlayingTheme = true;
+          updateThemeButtonsUI(true);
+
+          playTimpani(98, 73.42, 0.0, 1.3, 0.36);
+          playNoiseBurst(0.0, 1.8, 0.09, 'highpass', 4200);
+
+          const harpArpeggio = [
+            [293.66, 0.12],
+            [349.23, 0.28],
+            [440.00, 0.44],
+            [587.33, 0.60],
+            [659.25, 0.76],
+            [698.46, 0.92],
+            [880.00, 1.08]
+          ];
+          harpArpeggio.forEach(([freq, t]) => {
+            playVoice(freq, 'sine', t, 0.65, 0.16);
+            playVoice(freq * 2, 'triangle', t, 0.45, 0.05);
+          });
+
+          playTimpani(98, 73.42, 1.35, 0.7, 0.28);
+          playOrchestraChord([146.83, 220.00, 293.66, 349.23], 1.35, 1.45, 0.13);
+          playVoice(293.66, 'sawtooth', 1.35, 0.35, 0.12);
+          playVoice(349.23, 'sawtooth', 1.72, 0.35, 0.12);
+          playVoice(440.00, 'sawtooth', 2.08, 0.45, 0.14);
+          playVoice(392.00, 'sawtooth', 2.54, 0.28, 0.12);
+
+          playTimpani(82, 58.27, 2.85, 0.7, 0.26);
+          playOrchestraChord([116.54, 174.61, 293.66, 349.23], 2.85, 1.45, 0.13);
+          playVoice(349.23, 'sawtooth', 2.85, 0.35, 0.12);
+          playVoice(329.63, 'sawtooth', 3.22, 0.35, 0.12);
+          playVoice(293.66, 'sawtooth', 3.58, 0.45, 0.13);
+          playVoice(392.00, 'sawtooth', 4.04, 0.32, 0.13);
+
+          playTimpani(110, 82.41, 4.38, 0.75, 0.30);
+          playOrchestraChord([110.00, 220.00, 329.63, 440.00], 4.38, 1.25, 0.15);
+          playVoice(440.00, 'sawtooth', 4.38, 0.38, 0.14);
+          playVoice(466.16, 'sawtooth', 4.78, 0.36, 0.14);
+          playVoice(440.00, 'sawtooth', 5.16, 0.45, 0.15);
+
+          playTimpani(110, 73.42, 5.65, 1.6, 0.38);
+          playNoiseBurst(5.65, 2.0, 0.12, 'highpass', 3800);
+          playOrchestraChord([146.83, 220.00, 293.66, 349.23, 587.33], 5.65, 1.85, 0.18);
+
+          sched(() => {
+            isPlayingTheme = false;
+            updateThemeButtonsUI(false);
+          }, 7600);
+        }
+
+        /* 2. HIỆU ỨNG "LIGHTS DOWN" */
+        function playLightsDown() {
+          if (!state.soundEnabled) return;
+          const c = init();
+          if (!c) return;
+          try {
+            const now = c.currentTime;
+            const osc = c.createOscillator();
+            const gain = c.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(110, now);
+            osc.frequency.exponentialRampToValueAtTime(420, now + 0.32);
+            osc.frequency.exponentialRampToValueAtTime(65, now + 0.85);
+
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.linearRampToValueAtTime(0.16, now + 0.25);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.9);
+
+            osc.connect(gain);
+            gain.connect(masterGain);
+            osc.start(now);
+            osc.stop(now + 0.92);
+
+            playTimpani(95, 52, 0.28, 1.1, 0.32);
+          } catch (e) {}
+        }
+
+        /* 3. NHẠC NỀN HỒI HỘP 3 CHẶNG */
+        function startSuspenseBed(questionIndex) {
+          stopSuspenseBed();
+          if (!state.soundEnabled) return;
+
+          let tier = 1;
+          let intervalMs = 1600;
+          if (questionIndex >= 10) {
+            tier = 3;
+            intervalMs = 1050;
+          } else if (questionIndex >= 5) {
+            tier = 2;
+            intervalMs = 1320;
+          }
+
+          let beatStep = 0;
+          const marimbaNotesTier1 = [293.66, 349.23, 440.00, 349.23];
+          const bassNotesTier2 = [73.42, 73.42, 87.31, 65.41];
+          const highTensionTier3 = [587.33, 622.25, 587.33, 554.37];
+
+          const tickBed = () => {
+            if (!state.soundEnabled || state.lockedAnswer) return;
+
+            const heartGain = tier === 1 ? 0.06 : (tier === 2 ? 0.085 : 0.11);
+            playTimpani(72, 48, 0.0, 0.18, heartGain);
+            playTimpani(64, 44, 0.20, 0.22, heartGain * 0.85);
+
+            if (tier === 1) {
+              const note = marimbaNotesTier1[beatStep % marimbaNotesTier1.length];
+              playVoice(note, 'sine', 0.42, 0.38, 0.045);
+            } else if (tier === 2) {
+              const bass = bassNotesTier2[beatStep % bassNotesTier2.length];
+              playVoice(bass, 'triangle', 0.35, 0.65, 0.075);
+              if (beatStep % 2 === 1) {
+                playVoice(440, 'sine', 0.55, 0.4, 0.04);
+              }
+            } else {
+              const tensionNote = highTensionTier3[beatStep % highTensionTier3.length];
+              playVoice(73.42, 'sawtooth', 0.05, 0.55, 0.055);
+              playVoice(tensionNote, 'sine', 0.45, 0.42, 0.05);
+            }
+            beatStep++;
+          };
+
+          tickBed();
+          suspenseTimer = setInterval(tickBed, intervalMs);
+        }
+
+        function stopSuspenseBed() {
+          if (suspenseTimer) {
+            clearInterval(suspenseTimer);
+            suspenseTimer = null;
+          }
+        }
+
+        /* 4. KHÓA ĐÁP ÁN "FINAL ANSWER" (1.3s) */
+        function playFinalAnswerLock() {
+          if (!state.soundEnabled) return;
+          init();
+          playTimpani(92, 65, 0.0, 0.9, 0.3);
+          playVoice(146.83, 'triangle', 0.0, 1.15, 0.12);
+          playVoice(220.00, 'sine', 0.08, 1.1, 0.1);
+          playVoice(311.13, 'sine', 0.16, 1.0, 0.08);
+        }
+
+        /* 5A. ĐÁP ÁN ĐÚNG THƯỜNG + VỖ TAY */
+        function playCorrectStandard() {
+          if (!state.soundEnabled) return;
+          init();
+          playTimpani(110, 73.42, 0.0, 0.5, 0.25);
+          playVoice(293.66, 'triangle', 0.0, 0.32, 0.15);
+          playVoice(369.99, 'triangle', 0.10, 0.32, 0.15);
+          playVoice(440.00, 'triangle', 0.20, 0.35, 0.16);
+          playVoice(587.33, 'triangle', 0.30, 0.65, 0.18);
+          playNoiseBurst(0.25, 1.1, 0.065, 'bandpass', 1400);
+        }
+
+        /* 5B. VƯỢT MỐC AN TOÀN (2 TRIỆU / 22 TRIỆU ĐỒNG) */
+        function playMilestoneFanfare() {
+          if (!state.soundEnabled) return;
+          init();
+          playTimpani(110, 73.42, 0.0, 0.8, 0.34);
+          playNoiseBurst(0.1, 1.6, 0.09, 'highpass', 3600);
+          playNoiseBurst(0.3, 1.8, 0.08, 'bandpass', 1500);
+
+          const notes = [
+            [293.66, 0.22, 0.0],
+            [369.99, 0.22, 0.16],
+            [440.00, 0.22, 0.32],
+            [587.33, 0.55, 0.48],
+            [493.88, 0.24, 1.05],
+            [587.33, 0.85, 1.30]
+          ];
+          notes.forEach(([f, d, t]) => {
+            playVoice(f, 'sawtooth', t, d, 0.13);
+            playVoice(f, 'triangle', t, d, 0.15);
+          });
+        }
+
+        /* 5C. CHIẾN THẮNG CÂU 15 - 150.000.000 ĐỒNG */
+        function playMillionaireGrandVictory() {
+          if (!state.soundEnabled) return;
+          init();
+          playTimpani(110, 73.42, 0.0, 1.2, 0.38);
+          playNoiseBurst(0.0, 2.6, 0.12, 'highpass', 3800);
+          playNoiseBurst(0.4, 2.8, 0.10, 'bandpass', 1500);
+
+          const fanfare = [
+            [293.66, 0.20, 0.0],
+            [369.99, 0.20, 0.16],
+            [440.00, 0.20, 0.32],
+            [587.33, 0.45, 0.48],
+            [440.00, 0.20, 0.96],
+            [587.33, 0.35, 1.18],
+            [739.99, 0.35, 1.55],
+            [880.00, 1.25, 1.92]
+          ];
+          fanfare.forEach(([f, d, t]) => {
+            playVoice(f, 'sawtooth', t, d, 0.15);
+            playVoice(f, 'triangle', t, d, 0.17);
+          });
+          playOrchestraChord([146.83, 220.00, 293.66, 369.99, 587.33], 1.92, 1.5, 0.18);
+        }
+
+        /* 6. BÁO ĐÁP ÁN SAI */
+        function playWrongAnswer() {
+          if (!state.soundEnabled) return;
+          init();
+          playTimpani(82, 55, 0.0, 0.9, 0.28);
+          playVoice(174.61, 'sawtooth', 0.0, 0.45, 0.13);
+          playVoice(293.66, 'triangle', 0.0, 0.45, 0.12);
+          playVoice(164.81, 'sawtooth', 0.42, 1.15, 0.14);
+          playVoice(138.59, 'triangle', 0.42, 1.15, 0.14);
+        }
+
+        /* 7. ÂM THANH 4 QUYỀN TRỢ GIÚP */
+        function playLifeline5050() {
+          if (!state.soundEnabled) return;
+          const c = init();
+          if (!c) return;
+          try {
+            const now = c.currentTime;
+            const osc = c.createOscillator();
+            const gain = c.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(980, now);
+            osc.frequency.exponentialRampToValueAtTime(190, now + 0.38);
+            gain.gain.setValueAtTime(0.14, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+            osc.connect(gain);
+            gain.connect(masterGain);
+            osc.start(now);
+            osc.stop(now + 0.42);
+          } catch (e) {}
+        }
+
+        function playPhoneRing() {
+          if (!state.soundEnabled) return;
+          init();
+          [0.0, 0.35].forEach(offset => {
+            playVoice(880, 'sine', offset, 0.24, 0.12);
+            playVoice(1108.73, 'sine', offset, 0.24, 0.10);
+          });
+        }
+
+        function playClockTick(isUrgent) {
+          if (!state.soundEnabled) return;
+          playVoice(isUrgent ? 1050 : 780, 'sine', 0, 0.06, isUrgent ? 0.11 : 0.06);
+        }
+
+        function playAudiencePoll() {
+          if (!state.soundEnabled) return;
+          init();
+          const notes = [392, 440, 493.88, 523.25, 587.33, 659.25];
+          notes.forEach((f, idx) => {
+            playVoice(f, 'triangle', idx * 0.07, 0.18, 0.10);
+          });
+        }
+
+        function playSwapQuestion() {
+          if (!state.soundEnabled) return;
+          init();
+          playVoice(523.25, 'sine', 0.0, 0.18, 0.12);
+          playVoice(392.00, 'sine', 0.14, 0.18, 0.12);
+          playVoice(659.25, 'sine', 0.28, 0.28, 0.14);
+        }
+
+        function stopAll() {
+          stopSuspenseBed();
+          clearThemeTimers();
+        }
+
+        return {
+          init,
+          playIntroFanfare,
+          playLightsDown,
+          startSuspenseBed,
+          stopSuspenseBed,
+          playFinalAnswerLock,
+          playCorrectStandard,
+          playMilestoneFanfare,
+          playMillionaireGrandVictory,
+          playWrongAnswer,
+          playLifeline5050,
+          playPhoneRing,
+          playClockTick,
+          playAudiencePoll,
+          playSwapQuestion,
+          stopAll
+        };
+      })();
+
+      function updateThemeButtonsUI(isPlaying) {
+        const headerBtn = document.getElementById('btn-header-theme');
+        const headerLbl = document.getElementById('header-theme-label');
+        const introBtn = document.getElementById('btn-intro-theme');
+        const introTxt = document.getElementById('intro-theme-text');
+
+        if (isPlaying) {
+          headerBtn.classList.add('playing-theme');
+          headerLbl.textContent = 'Đang phát...';
+          if (introBtn) introBtn.classList.add('active-play');
+          if (introTxt) introTxt.textContent = 'Đang phát nhạc hiệu Ai là triệu phú...';
+        } else {
+          headerBtn.classList.remove('playing-theme');
+          headerLbl.textContent = 'Nhạc hiệu';
+          if (introBtn) introBtn.classList.remove('active-play');
+          if (introTxt) introTxt.textContent = 'Nghe nhạc hiệu Ai là triệu phú';
+        }
+      }
+
+      /* ----------------------------------------------------------------------
+         5. TRẠNG THÁI TRÒ CHƠI & QUY TẮC TÍNH TIỀN THƯỞNG (ĐƠN VỊ: ĐỒNG)
+         ---------------------------------------------------------------------- */
+      const STORAGE_KEY = 'altp_dakto_1972_money_v1';
+      let state = {
+        playerName: '',
+        playerUnit: '',
+        currentIndex: 0, // 0..14 (số câu đã vượt qua = currentIndex)
+        questionsPool: [],
+        backupPool: [],
+        currentShuffledOptions: [],
+        currentCorrectIdx: 0,
+        eliminatedIndices: [],
+        lockedAnswer: false,
+        lifelines: {
+          fiftyFifty: false,
+          expert: false,
+          audience: false,
+          swap: false
+        },
+        soundEnabled: true
+      };
+
+      function showScreen(id) {
+        document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function getCurrentEarnedPrize() {
+        if (state.currentIndex === 0) {
+          return { level: 0, amount: 0, numStr: '0', millionNote: '' };
+        }
+        return PRIZE_LADDER[state.currentIndex - 1];
+      }
+
+      function getSafeMilestonePrize() {
+        if (state.currentIndex >= 15) return PRIZE_LADDER[14];
+        if (state.currentIndex >= 10) return PRIZE_LADDER[9];
+        if (state.currentIndex >= 5)  return PRIZE_LADDER[4];
+        return { level: 0, amount: 0, numStr: '0', millionNote: '' };
+      }
+
+      /* ----------------------------------------------------------------------
+         6. ĐĂNG KÝ NGƯỜI CHƠI BẮT BUỘC NHẬP TÊN
+         ---------------------------------------------------------------------- */
+      const regForm = document.getElementById('reg-form');
+      const inputName = document.getElementById('player-name');
+      const inputUnit = document.getElementById('player-unit');
+      const nameError = document.getElementById('name-error');
+
+      inputName.addEventListener('input', () => {
+        if (inputName.value.trim().length >= 2) {
+          inputName.classList.remove('error');
+          nameError.classList.remove('visible');
+        }
+      });
+
+      document.getElementById('btn-intro-theme').addEventListener('click', () => {
+        if (!state.soundEnabled) {
+          state.soundEnabled = true;
+          document.getElementById('btn-sound').classList.remove('muted');
+          document.getElementById('sound-label').textContent = 'Bật tiếng';
+        }
+        MillionaireSoundEngine.playIntroFanfare();
+      });
+
+      document.getElementById('btn-header-theme').addEventListener('click', () => {
+        if (!state.soundEnabled) {
+          state.soundEnabled = true;
+          document.getElementById('btn-sound').classList.remove('muted');
+          document.getElementById('sound-label').textContent = 'Bật tiếng';
+        }
+        MillionaireSoundEngine.playIntroFanfare();
+      });
+
+      regForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cleanName = inputName.value.trim();
+        const cleanUnit = inputUnit.value.trim();
+
+        if (cleanName.length < 2) {
+          MillionaireSoundEngine.playWrongAnswer();
+          inputName.classList.remove('error');
+          void inputName.offsetWidth;
+          inputName.classList.add('error');
+          nameError.classList.add('visible');
+          inputName.focus();
+          return;
+        }
+
+        state.playerName = cleanName;
+        state.playerUnit = cleanUnit || 'Tự do';
+        startNewGame(true);
+      });
+
+      function startNewGame(withIntroTheme) {
+        state.currentIndex = 0;
+        state.questionsPool = MAIN_QUESTIONS.map(item => ({ ...item }));
+        state.backupPool = BACKUP_QUESTIONS.map(item => ({ ...item }));
+        state.lifelines = {
+          fiftyFifty: false,
+          expert: false,
+          audience: false,
+          swap: false
+        };
+
+        ['ll-5050', 'll-expert', 'll-audience', 'll-swap'].forEach(id => {
+          const btn = document.getElementById(id);
+          btn.disabled = false;
+          btn.classList.remove('used');
+        });
+
+        showScreen('screen-game');
+        renderQuestion(false);
+
+        if (withIntroTheme) {
+          MillionaireSoundEngine.playIntroFanfare();
+          setTimeout(() => {
+            if (document.getElementById('screen-game').classList.contains('active') && !state.lockedAnswer) {
+              MillionaireSoundEngine.startSuspenseBed(state.currentIndex);
+            }
+          }, 7650);
+        } else {
+          MillionaireSoundEngine.playLightsDown();
+          MillionaireSoundEngine.startSuspenseBed(0);
+        }
+      }
+
+      /* ----------------------------------------------------------------------
+         7. HIỂN THỊ THANG 15 MỐC TIỀN THƯỞNG & CÂU HỎI HIỆN TẠI
+         ---------------------------------------------------------------------- */
+      function renderLadder() {
+        const listEl = document.getElementById('ladder-list');
+        const reversed = [...PRIZE_LADDER].reverse();
+        listEl.innerHTML = reversed.map(item => {
+          const qIdx = item.level - 1;
+          let cls = 'ladder-row';
+          if (item.safe) cls += ' milestone';
+          if (qIdx < state.currentIndex) cls += ' passed';
+          if (qIdx === state.currentIndex) cls += ' current';
+
+          const marker = qIdx < state.currentIndex ? '✔' : (qIdx === state.currentIndex ? '▶' : '◆');
+          return `
+            <li class="${cls}">
+              <span class="ladder-qnum">
+                <span class="ladder-dot">${marker}</span>
+                <span>Câu ${item.level}</span>
+              </span>
+              <span>${item.numStr} đồng</span>
+            </li>
+          `;
+        }).join('');
+      }
+
+      function renderQuestion(triggerLightsDown = true) {
+        state.lockedAnswer = false;
+        state.eliminatedIndices = [];
+
+        if (triggerLightsDown) {
+          MillionaireSoundEngine.playLightsDown();
+          MillionaireSoundEngine.startSuspenseBed(state.currentIndex);
+        }
+
+        const qObj = state.questionsPool[state.currentIndex];
+        const ladderInfo = PRIZE_LADDER[state.currentIndex];
+
+        const paired = qObj.options.map((text, idx) => ({
+          text,
+          isCorrect: idx === qObj.correct
+        }));
+        for (let i = paired.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [paired[i], paired[j]] = [paired[j], paired[i]];
+        }
+        state.currentShuffledOptions = paired;
+        state.currentCorrectIdx = paired.findIndex(p => p.isCorrect);
+
+        const safePrize = getSafeMilestonePrize();
+        const earned = getCurrentEarnedPrize();
+        document.getElementById('hud-contestant').textContent = `Thí sinh: ${state.playerName} (${state.playerUnit})`;
+        document.getElementById('hud-safe-prize').textContent =
+          `Tiền thưởng hiện có: ${formatMoneyLower(earned)} • Mốc an toàn: ${formatMoneyLower(safePrize)}`;
+        document.getElementById('btn-walkaway').textContent = `Dừng cuộc chơi (Nhận ${earned.numStr} đ)`;
+
+        const milestoneTag = ladderInfo.safe ? ' ★ MỐC AN TOÀN ★' : '';
+        document.getElementById('q-meta-pill').textContent =
+          `CÂU HỎI ${ladderInfo.level} / 15 • TIỀN THƯỞNG: ${formatMoneyUpper(ladderInfo)}${milestoneTag}`;
+
+        document.getElementById('question-text').textContent = qObj.q;
+
+        document.getElementById('suspense-banner').classList.remove('visible');
+        const historyCard = document.getElementById('history-card');
+        historyCard.className = 'history-modal-card';
+
+        const letters = ['A', 'B', 'C', 'D'];
+        const grid = document.getElementById('answers-grid');
+        grid.innerHTML = paired.map((opt, idx) => `
+          <div class="answer-hex-wrap">
+            <button type="button" class="answer-btn" data-idx="${idx}">
+              <span class="answer-btn-inner">
+                <span class="ans-diamond">◆</span>
+                <span class="ans-letter">${letters[idx]}:</span>
+                <span>${opt.text}</span>
+              </span>
+            </button>
+          </div>
+        `).join('');
+
+        grid.querySelectorAll('.answer-btn').forEach(btn => {
+          btn.addEventListener('click', () => handleAnswerSelection(Number(btn.getAttribute('data-idx'))));
+        });
+
+        renderLadder();
+      }
+
+      /* ----------------------------------------------------------------------
+         8. XỬ LÝ CHỌN ĐÁP ÁN & HIỆU ỨNG "FINAL ANSWER" 1.3 GIÂY
+         ---------------------------------------------------------------------- */
+      function handleAnswerSelection(chosenIdx) {
+        if (state.lockedAnswer) return;
+        state.lockedAnswer = true;
+        MillionaireSoundEngine.stopAll();
+
+        const allBtns = document.querySelectorAll('.answer-btn');
+        allBtns.forEach(b => { b.disabled = true; });
+
+        const chosenBtn = allBtns[chosenIdx];
+        chosenBtn.classList.add('locked');
+        MillionaireSoundEngine.playFinalAnswerLock();
+
+        const suspense = document.getElementById('suspense-banner');
+        const letters = ['A', 'B', 'C', 'D'];
+        suspense.textContent = `⏳ Phương án ${letters[chosenIdx]} là câu trả lời cuối cùng của bạn... Đang kiểm tra kết quả!`;
+        suspense.classList.add('visible');
+
+        setTimeout(() => {
+          suspense.classList.remove('visible');
+          chosenBtn.classList.remove('locked');
+
+          const qObj = state.questionsPool[state.currentIndex];
+          const historyCard = document.getElementById('history-card');
+          const cardTitle = document.getElementById('history-card-title');
+          const cardBody = document.getElementById('history-card-body');
+          const nextBtnText = document.getElementById('btn-next-step-text');
+
+          if (chosenIdx === state.currentCorrectIdx) {
+            chosenBtn.classList.add('correct');
+            const ladderInfo = PRIZE_LADDER[state.currentIndex];
+
+            if (state.currentIndex === 14) {
+              MillionaireSoundEngine.playMillionaireGrandVictory();
+            } else if (ladderInfo.safe) {
+              MillionaireSoundEngine.playMilestoneFanfare();
+            } else {
+              MillionaireSoundEngine.playCorrectStandard();
+            }
+
+            // Cập nhật ngay hiển thị tiền thưởng hiện có trên thanh trạng thái
+            document.getElementById('hud-safe-prize').textContent =
+              `Tiền thưởng hiện có: ${formatMoneyLower(ladderInfo)} • Mốc an toàn: ${formatMoneyLower(ladderInfo.safe ? ladderInfo : getSafeMilestonePrize())}`;
+            document.getElementById('btn-walkaway').textContent = `Dừng cuộc chơi (Nhận ${ladderInfo.numStr} đ)`;
+
+            historyCard.className = 'history-modal-card visible win-card';
+            const milestoneBadge = ladderInfo.safe ? ' (ĐẠT MỐC AN TOÀN!)' : '';
+            cardTitle.textContent = `✔ CHÍNH XÁC! TIỀN THƯỞNG ${formatMoneyUpper(ladderInfo)}${milestoneBadge} — GIẢI MÃ SỬ LIỆU:`;
+            cardBody.textContent = qObj.source;
+
+            if (state.currentIndex < 14) {
+              nextBtnText.textContent = `TIẾP TỤC CÂU ${state.currentIndex + 2} / 15 ➔`;
+            } else {
+              nextBtnText.textContent = 'NHẬN DANH HIỆU TRIỆU PHÚ SỬ HỌC ★';
+            }
+          } else {
+            chosenBtn.classList.add('wrong');
+            allBtns[state.currentCorrectIdx].classList.add('correct');
+            MillionaireSoundEngine.playWrongAnswer();
+
+            const safePrize = getSafeMilestonePrize();
+            historyCard.className = 'history-modal-card visible lose-card';
+            cardTitle.textContent = `✖ RẤT TIẾC! ĐÁP ÁN ĐÚNG LÀ ${letters[state.currentCorrectIdx]} — TƯ LIỆU LỊCH SỬ:`;
+            cardBody.textContent = `${qObj.source} (Dừng bước tại Câu ${state.currentIndex + 1}/15 và nhận tiền thưởng tại mốc an toàn gần nhất: ${formatMoneyWithNote(safePrize)}).`;
+            nextBtnText.textContent = 'XEM GIẤY CHỨNG NHẬN & BẢNG VÀNG ➔';
+          }
+        }, 1300);
+      }
+
+      document.getElementById('btn-next-step').addEventListener('click', () => {
+        const isWinCard = document.getElementById('history-card').classList.contains('win-card');
+        if (isWinCard) {
+          if (state.currentIndex < 14) {
+            state.currentIndex++;
+            renderQuestion(true);
+          } else {
+            concludeGame('victory');
+          }
+        } else {
+          concludeGame('wrong');
+        }
+      });
+
+      document.getElementById('btn-walkaway').addEventListener('click', () => {
+        if (state.lockedAnswer) return;
+        const earned = getCurrentEarnedPrize();
+        openStudioModal(
+          'XÁC NHẬN DỪNG CUỘC CHƠI',
+          `
+            <p style="font-size:0.95rem; line-height:1.55; margin-bottom:16px;">
+              Đồng chí <strong>${escapeHtml(state.playerName)}</strong> đang ở <strong>Câu ${state.currentIndex + 1}</strong>. Nếu dừng cuộc chơi ngay lúc này, đồng chí sẽ bảo toàn trọn vẹn số tiền thưởng đã đạt được là <strong style="color:#f5c84c;">${formatMoneyWithNote(earned)}</strong>.
+            </p>
+            <button type="button" class="btn-hotseat" id="confirm-walkaway-btn" style="min-height:48px; margin-bottom:10px;">
+              <span>XÁC NHẬN DỪNG & NHẬN ${formatMoneyUpper(earned)}</span>
+            </button>
+          `
+        );
+        document.getElementById('confirm-walkaway-btn').addEventListener('click', () => {
+          closeStudioModal();
+          MillionaireSoundEngine.playCorrectStandard();
+          concludeGame('walkaway');
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         9. 4 QUYỀN TRỢ GIÚP TƯƠNG TÁC THỰC SỰ + ÂM THANH RIÊNG
+         ---------------------------------------------------------------------- */
+      function markLifelineUsed(key, btnId) {
+        state.lifelines[key] = true;
+        const btn = document.getElementById(btnId);
+        btn.disabled = true;
+        btn.classList.add('used');
+      }
+
+      document.getElementById('ll-5050').addEventListener('click', () => {
+        if (state.lifelines.fiftyFifty || state.lockedAnswer) return;
+        markLifelineUsed('fiftyFifty', 'll-5050');
+        MillionaireSoundEngine.playLifeline5050();
+
+        const wrongIndices = [0, 1, 2, 3].filter(i => i !== state.currentCorrectIdx);
+        wrongIndices.sort(() => Math.random() - 0.5);
+        const toRemove = wrongIndices.slice(0, 2);
+        state.eliminatedIndices = toRemove;
+
+        const allBtns = document.querySelectorAll('.answer-btn');
+        toRemove.forEach(idx => {
+          allBtns[idx].classList.add('eliminated');
+          allBtns[idx].disabled = true;
+        });
+      });
+
+      let callCountdownTimer = null;
+      document.getElementById('ll-expert').addEventListener('click', () => {
+        if (state.lifelines.expert || state.lockedAnswer) return;
+        markLifelineUsed('expert', 'll-expert');
+        MillionaireSoundEngine.playPhoneRing();
+
+        const qObj = state.questionsPool[state.currentIndex];
+        const letters = ['A', 'B', 'C', 'D'];
+        const correctLetter = letters[state.currentCorrectIdx];
+
+        let secLeft = 30;
+        openStudioModal(
+          '📞 KẾT NỐI CHUYÊN GIA LỊCH SỬ QUÂN SỰ',
+          `
+            <div class="expert-profile">
+              <div class="expert-avatar">GS</div>
+              <div>
+                <div style="font-weight:800; font-size:0.92rem;">PGS.TS Lịch sử Quân sự</div>
+                <div style="font-size:0.76rem; color:#93c5fd;">Viện Lịch sử Quân sự Việt Nam</div>
+              </div>
+              <div class="call-timer-pill" id="expert-timer">⏱ 30s</div>
+            </div>
+            <div class="expert-speech">
+              "Chào đồng chí <strong>${escapeHtml(state.playerName)}</strong>! Đối chiếu với hồ sơ lưu trữ Chiến dịch Bắc Tây Nguyên Xuân – Hè 1972, ${qObj.expertTip} Tôi tư vấn đồng chí tự tin chọn phương án <strong style="color:#f5c84c;">${correctLetter}</strong>!"
+            </div>
+          `
+        );
+
+        clearInterval(callCountdownTimer);
+        callCountdownTimer = setInterval(() => {
+          secLeft--;
+          const timerEl = document.getElementById('expert-timer');
+          if (timerEl) {
+            timerEl.textContent = secLeft > 0 ? `⏱ ${secLeft}s` : 'Đã kết thúc';
+          }
+          if (secLeft > 0) {
+            MillionaireSoundEngine.playClockTick(secLeft <= 5);
+          } else {
+            clearInterval(callCountdownTimer);
+          }
+        }, 1000);
+      });
+
+      document.getElementById('ll-audience').addEventListener('click', () => {
+        if (state.lifelines.audience || state.lockedAnswer) return;
+        markLifelineUsed('audience', 'll-audience');
+        MillionaireSoundEngine.playAudiencePoll();
+
+        const activeIndices = [0, 1, 2, 3].filter(i => !state.eliminatedIndices.includes(i));
+        const pcts = [0, 0, 0, 0];
+
+        const correctShare = Math.max(52, 78 - state.currentIndex * 2) + Math.floor(Math.random() * 8);
+        pcts[state.currentCorrectIdx] = correctShare;
+
+        let remaining = 100 - correctShare;
+        const otherActive = activeIndices.filter(i => i !== state.currentCorrectIdx);
+        otherActive.forEach((idx, pos) => {
+          if (pos === otherActive.length - 1) {
+            pcts[idx] = remaining;
+          } else {
+            const part = Math.floor(Math.random() * (remaining + 1));
+            pcts[idx] = part;
+            remaining -= part;
+          }
+        });
+
+        const letters = ['A', 'B', 'C', 'D'];
+        openStudioModal(
+          '📊 Ý KIẾN KHÁN GIẢ TRƯỜNG QUAY',
+          `
+            <div class="audience-chart">
+              ${letters.map((L, idx) => `
+                <div class="bar-col">
+                  <div class="bar-pct">${pcts[idx]}%</div>
+                  <div class="bar-fill ${idx === state.currentCorrectIdx ? 'top-bar' : ''}" style="height: ${Math.max(4, pcts[idx])}%;"></div>
+                  <div class="bar-letter">${L}</div>
+                </div>
+              `).join('')}
+            </div>
+            <p style="font-size:0.84rem; color:#cbd5e1; text-align:center; margin-bottom:12px;">
+              Kết quả bình chọn trực tiếp từ 100 khán giả tại trường quay.
+            </p>
+          `
+        );
+      });
+
+      document.getElementById('ll-swap').addEventListener('click', () => {
+        if (state.lifelines.swap || state.lockedAnswer) return;
+        if (!state.backupPool.length) return;
+
+        markLifelineUsed('swap', 'll-swap');
+        MillionaireSoundEngine.playSwapQuestion();
+        const replacement = state.backupPool.shift();
+        state.questionsPool[state.currentIndex] = replacement;
+        renderQuestion(false);
+      });
+
+      function openStudioModal(title, htmlBody) {
+        document.getElementById('modal-title').textContent = title;
+        document.getElementById('modal-dynamic-content').innerHTML = htmlBody;
+        document.getElementById('lifeline-modal').classList.add('open');
+      }
+
+      function closeStudioModal() {
+        clearInterval(callCountdownTimer);
+        document.getElementById('lifeline-modal').classList.remove('open');
+      }
+
+      document.getElementById('btn-close-modal').addEventListener('click', closeStudioModal);
+
+      /* ----------------------------------------------------------------------
+         10. MÀN HÌNH KẾT THÚC, CHỨNG NHẬN & BẢNG VÀNG LOCALSTORAGE (ĐƠN VỊ: ĐỒNG)
+         ---------------------------------------------------------------------- */
+      function concludeGame(mode) {
+        MillionaireSoundEngine.stopAll();
+        let finalPrizeObj = { level: 0, amount: 0, numStr: '0', millionNote: '' };
+        let passedCount = state.currentIndex;
+        let reasonText = '';
+
+        if (mode === 'victory') {
+          passedCount = 15;
+          finalPrizeObj = PRIZE_LADDER[14];
+          reasonText = `Xuất sắc chinh phục trọn vẹn 15/15 câu hỏi lịch sử về Chiến thắng Đăk Tô – Tân Cảnh (24/4/1972) và giành giải thưởng cao nhất: ${formatMoneyWithNote(finalPrizeObj)}!`;
+        } else if (mode === 'walkaway') {
+          passedCount = state.currentIndex;
+          finalPrizeObj = getCurrentEarnedPrize();
+          if (passedCount > 0) {
+            reasonText = `Bảo toàn tiền thưởng sau khi vượt qua Câu ${passedCount}/15: ${formatMoneyWithNote(finalPrizeObj)}.`;
+          } else {
+            reasonText = `Chủ động dừng cuộc chơi tại Câu 1/15 với mức tiền thưởng: 0 đồng.`;
+          }
+        } else {
+          passedCount = state.currentIndex;
+          finalPrizeObj = getSafeMilestonePrize();
+          reasonText = `Dừng bước tại Câu ${state.currentIndex + 1}/15 và nhận tiền thưởng tại mốc an toàn gần nhất: ${formatMoneyWithNote(finalPrizeObj)}.`;
+        }
+
+        let badgeTitle = '★ CHIẾN SĨ TÌM HIỂU LỊCH SỬ ★';
+        if (passedCount === 15) {
+          badgeTitle = '👑 TRIỆU PHÚ SỬ HỌC ĐĂK TÔ – TÂN CẢNH 👑';
+        } else if (passedCount >= 10) {
+          badgeTitle = '★ DŨNG SĨ QUYẾT THẮNG E42 ★';
+        } else if (passedCount >= 5) {
+          badgeTitle = '★ CHIẾN SĨ XUẤT SẮC MẶT TRẬN TÂY NGUYÊN ★';
+        }
+
+        document.getElementById('cert-player-name').textContent = state.playerName.toUpperCase();
+        document.getElementById('cert-player-unit').textContent = `Lớp / Đơn vị: ${state.playerUnit}`;
+        document.getElementById('cert-rank-badge').textContent = badgeTitle;
+        document.getElementById('cert-final-prize').textContent = formatMoneyUpper(finalPrizeObj);
+        document.getElementById('cert-reason-text').textContent = reasonText;
+
+        const runId = Date.now();
+        saveRecord({
+          id: runId,
+          name: state.playerName,
+          unit: state.playerUnit,
+          passed: passedCount,
+          amount: finalPrizeObj.amount,
+          moneyText: formatMoneyLower(finalPrizeObj)
+        });
+        renderLeaderboard(runId);
+
+        showScreen('screen-result');
+      }
+
+      function saveRecord(entry) {
+        try {
+          const list = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+          list.push(entry);
+          list.sort((a, b) => {
+            if (b.amount !== a.amount) return b.amount - a.amount;
+            return b.passed - a.passed;
+          });
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(list.slice(0, 10)));
+        } catch (e) {}
+      }
+
+      function renderLeaderboard(currentId) {
+        const tbody = document.getElementById('lb-tbody');
+        let list = [];
+        try {
+          list = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        } catch (e) {}
+
+        if (!list.length) {
+          tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;">Chưa có dữ liệu xếp hạng.</td></tr>';
+          return;
+        }
+
+        tbody.innerHTML = list.map((row, i) => {
+          const medal = i === 0 ? '🥇' : (i === 1 ? '🥈' : (i === 2 ? '🥉' : `#${i + 1}`));
+          const isMe = row.id === currentId;
+          return `
+            <tr class="${isMe ? 'highlight-me' : ''}">
+              <td>${medal}</td>
+              <td>${escapeHtml(row.name)} ${isMe ? '(Bạn)' : ''}</td>
+              <td>${escapeHtml(row.unit)}</td>
+              <td>${row.passed}/15</td>
+              <td><strong style="color:#f5c84c;">${row.moneyText}</strong></td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      /* ----------------------------------------------------------------------
+         11. SỰ KIỆN THANH CÔNG CỤ, DRAWER MOBILE, CHƠI LẠI & IN CHỨNG NHẬN
+         ---------------------------------------------------------------------- */
+      document.getElementById('btn-sound').addEventListener('click', function () {
+        state.soundEnabled = !state.soundEnabled;
+        const label = document.getElementById('sound-label');
+        if (state.soundEnabled) {
+          this.classList.remove('muted');
+          label.textContent = 'Bật tiếng';
+          MillionaireSoundEngine.playCorrectStandard();
+          if (document.getElementById('screen-game').classList.contains('active') && !state.lockedAnswer) {
+            MillionaireSoundEngine.startSuspenseBed(state.currentIndex);
+          }
+        } else {
+          this.classList.add('muted');
+          label.textContent = 'Tắt tiếng';
+          MillionaireSoundEngine.stopAll();
+        }
+      });
+
+      document.getElementById('btn-open-ladder').addEventListener('click', () => {
+        document.getElementById('ladder-panel').classList.add('mobile-open');
+      });
+
+      document.getElementById('btn-close-ladder').addEventListener('click', () => {
+        document.getElementById('ladder-panel').classList.remove('mobile-open');
+      });
+
+      document.getElementById('btn-play-again').addEventListener('click', () => {
+        startNewGame(false);
+      });
+
+      document.getElementById('btn-change-player').addEventListener('click', () => {
+        MillionaireSoundEngine.stopAll();
+        inputName.value = '';
+        inputUnit.value = '';
+        inputName.classList.remove('error');
+        nameError.classList.remove('visible');
+        showScreen('screen-login');
+        setTimeout(() => inputName.focus(), 150);
+      });
+
+      document.getElementById('btn-print-cert').addEventListener('click', () => {
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>
